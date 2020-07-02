@@ -89,11 +89,11 @@ Part of the output is shown here:
 768/768 [==============================] - 0s 25us/step
 accuracy: 79.17%
 
-Program 2:
+# Program 2:
 
 Change the data source to Breast Cancer dataset * available in the source folder and make required changes
 
-Program Description
+# Program Description
 
 1. The first step is to import all the necessary libraries required for the reading and applying sequential model to the dataset.
 2. to train the neural network to predict the type of breast cancer
@@ -105,7 +105,7 @@ Program Description
 8. The train_test_ split function is used to train and test the data.
 9. The accuracy achieved is 87.79 %.
 
-Program Source Code
+# Program Source Code
 
 -Importing libraries
 import pandas as pd
@@ -157,7 +157,7 @@ from sklearn.metrics import confusion_matrix
 cm = confusion_matrix(y_test, y_pred)
 print("Our accuracy is {}%".format(((cm[0][0] + cm[1][1])/57)*100))
 
-Output:
+# Output:
 
 "C:\Users\Devna Chaturvedi\anaconda3\envs\om\python.exe" "C:/Users/Devna Chaturvedi/PycharmProjects/untitled/Program 1 ICP 8.py"
 Using TensorFlow backend.
@@ -774,20 +774,20 @@ Epoch 150/150
 512/512 [==============================] - 0s 0us/step - loss: 0.1874 - accuracy: 0.9180
 Our accuracy is 87.71929824561403%
 
-Program 3:
+# Program 3:
 
 3.	Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).
 from sklearn.preprocessing import StandardScaler
 
 sc = StandardScaler()
 
-Program Description:
+# Program Description:
 
 1. The entire program is the same except for the step before creating a sequential model we need to normalize the data.
 2. Normalization of the data changes the accuracy of the data.
 3. AFter normalization when we feed the data into the model the accuracy changes to 98.24%
 
-Program Code:
+# Program Code:
 
 -Importing libraries
 import pandas as pd
@@ -844,7 +844,7 @@ from sklearn.metrics import confusion_matrix
 cm = confusion_matrix(y_test, y_pred)
 print("Our accuracy is {}%".format(((cm[0][0] + cm[1][1])/57)*100))
 
-Output:
+# Output:
 
 "C:\Users\Devna Chaturvedi\anaconda3\envs\om\python.exe" "C:/Users/Devna Chaturvedi/PycharmProjects/untitled/ICP 8 - 3.py"
 Using TensorFlow backend.
